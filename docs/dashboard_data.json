@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
@@ -14,12 +14,12 @@
       "change_pct": -1.17
     },
     "GOLD_USD": {
-      "price": 3639.6,
-      "change_pct": 0.53
+      "price": 3668.5,
+      "change_pct": 1.33
     },
     "BRENT": {
-      "price": 95.44,
-      "change_pct": 4.68
+      "price": 90.84,
+      "change_pct": -0.36
     },
     "USDINR": {
       "price": 92.99,
@@ -28,11 +28,15 @@
   },
   "global_scroll": [
     {
-      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
+      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
       "impact": "Neutral"
     },
     {
-      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
+      "headline": "Fed, ECB and BOJ interest-rate decisions, Coinbase earnings: Crypto Week Ahead",
+      "impact": "Neutral"
+    },
+    {
+      "headline": "EMEA Morning Briefing: ECB Rate Decision in Focus After Fed Stands Pat",
       "impact": "Neutral"
     }
   ],
