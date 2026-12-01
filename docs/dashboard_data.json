@@ -1,55 +1,51 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-02",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 26150.55,
-      "change_pct": 2.12
+      "price": 25893.25,
+      "change_pct": -0.3
     },
     "SENSEX": {
-      "price": 85021.02,
-      "change_pct": 2.02
+      "price": 84483.08,
+      "change_pct": -0.63
     },
     "GOLD_USD": {
-      "price": 3681.1,
-      "change_pct": -0.53
+      "price": 3635.1,
+      "change_pct": -0.92
     },
     "BRENT": {
-      "price": 88.72,
-      "change_pct": -3.34
+      "price": 92.1,
+      "change_pct": 3.07
     },
     "USDINR": {
-      "price": 92.32,
-      "change_pct": -0.71
+      "price": 92.49,
+      "change_pct": 0.22
     }
   },
   "global_scroll": [
     {
-      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
       "impact": "Neutral"
     },
     {
-      "headline": "Fed, ECB and BOJ interest-rate decisions, Coinbase earnings: Crypto Week Ahead",
-      "impact": "Neutral"
-    },
-    {
-      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
+      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
       "impact": "Neutral"
     }
   ],
   "daily_pulse": {
-    "media_headline": "India macro indicators remain in focus amid policy and liquidity shifts.",
+    "media_headline": "Stock Market Highlights: Sensex falls 538 points, Nifty ends below 25,900; auto, realty and banking stocks drag",
     "social_sentiment": "Bullish",
     "trending_tags": [
-      "#India",
-      "#Macro",
-      "#Indicators",
-      "#Remain",
-      "#Focus",
-      "#Policy"
+      "#Sensex",
+      "#Nifty",
+      "#Stock",
+      "#Market",
+      "#Points",
+      "#Today"
     ]
   },
   "horizons": {
