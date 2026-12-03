@@ -1,51 +1,55 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25893.25,
-      "change_pct": -0.3
+      "price": 25670.0,
+      "change_pct": -0.86
     },
     "SENSEX": {
-      "price": 84483.08,
-      "change_pct": -0.63
+      "price": 83630.69,
+      "change_pct": -1.01
     },
     "GOLD_USD": {
-      "price": 3635.1,
-      "change_pct": -0.92
+      "price": 3670.4,
+      "change_pct": 1.22
     },
     "BRENT": {
-      "price": 92.1,
-      "change_pct": 3.07
+      "price": 92.77,
+      "change_pct": 0.32
     },
     "USDINR": {
-      "price": 92.49,
-      "change_pct": 0.22
+      "price": 92.97,
+      "change_pct": 0.52
     }
   },
   "global_scroll": [
     {
-      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
+      "headline": "Federal Reserve approves third rate cut of 2025, cautions about 'uncertainty' in economic outlook",
       "impact": "Neutral"
     },
     {
-      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
+      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
       "impact": "Neutral"
+    },
+    {
+      "headline": "Fed official predicts when to expect interest rate cuts",
+      "impact": "Negative"
     }
   ],
   "daily_pulse": {
-    "media_headline": "Stock Market Highlights: Sensex falls 538 points, Nifty ends below 25,900; auto, realty and banking stocks drag",
+    "media_headline": "India macro indicators remain in focus amid policy and liquidity shifts.",
     "social_sentiment": "Bullish",
     "trending_tags": [
-      "#Sensex",
-      "#Nifty",
-      "#Stock",
-      "#Market",
-      "#Points",
-      "#Today"
+      "#India",
+      "#Macro",
+      "#Indicators",
+      "#Remain",
+      "#Focus",
+      "#Policy"
     ]
   },
   "horizons": {
