@@ -1,43 +1,43 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25670.0,
-      "change_pct": -0.86
+      "price": 25648.5,
+      "change_pct": -0.08
     },
     "SENSEX": {
-      "price": 83630.69,
-      "change_pct": -1.01
+      "price": 83367.37,
+      "change_pct": -0.31
     },
     "GOLD_USD": {
-      "price": 3670.4,
-      "change_pct": 1.22
+      "price": 3726.2,
+      "change_pct": 1.31
     },
     "BRENT": {
-      "price": 92.77,
-      "change_pct": 0.32
+      "price": 89.64,
+      "change_pct": -3.05
     },
     "USDINR": {
-      "price": 92.97,
-      "change_pct": 0.52
+      "price": 92.87,
+      "change_pct": -0.0
     }
   },
   "global_scroll": [
-    {
-      "headline": "Federal Reserve approves third rate cut of 2025, cautions about 'uncertainty' in economic outlook",
-      "impact": "Neutral"
-    },
     {
       "headline": "US Fed holds rates: Will RBI get room to rethink policy",
       "impact": "Neutral"
     },
     {
-      "headline": "Fed official predicts when to expect interest rate cuts",
-      "impact": "Negative"
+      "headline": "Fed, ECB and BOJ interest-rate decisions, Coinbase earnings: Crypto Week Ahead",
+      "impact": "Neutral"
+    },
+    {
+      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
+      "impact": "Neutral"
     }
   ],
   "daily_pulse": {
