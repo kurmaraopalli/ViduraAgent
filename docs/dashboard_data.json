@@ -1,42 +1,42 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25648.5,
-      "change_pct": -0.08
+      "price": 25698.9,
+      "change_pct": 0.33
     },
     "SENSEX": {
-      "price": 83367.37,
-      "change_pct": -0.31
+      "price": 83796.94,
+      "change_pct": 0.52
     },
     "GOLD_USD": {
-      "price": 3726.2,
-      "change_pct": 1.31
+      "price": 3783.3,
+      "change_pct": 2.32
     },
     "BRENT": {
-      "price": 89.64,
-      "change_pct": -3.05
+      "price": 91.63,
+      "change_pct": 2.55
     },
     "USDINR": {
-      "price": 92.87,
-      "change_pct": -0.0
+      "price": 92.98,
+      "change_pct": 0.11
     }
   },
   "global_scroll": [
     {
-      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "headline": "Here's the inflation breakdown for October 2026 — in one chart",
       "impact": "Neutral"
     },
     {
-      "headline": "Fed, ECB and BOJ interest-rate decisions, Coinbase earnings: Crypto Week Ahead",
-      "impact": "Neutral"
+      "headline": "'Not great': October CPI inflation rises 0.4% as food and rent costs spike",
+      "impact": "Positive"
     },
     {
-      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
+      "headline": "CPI inflation data cools as expected, may keep Fed rate hikes on hold (live coverage)",
       "impact": "Neutral"
     }
   ],
