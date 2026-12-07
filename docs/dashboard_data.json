@@ -1,42 +1,38 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25698.9,
-      "change_pct": 0.33
+      "price": 25921.2,
+      "change_pct": 0.87
     },
     "SENSEX": {
-      "price": 83796.94,
-      "change_pct": 0.52
+      "price": 84478.13,
+      "change_pct": 0.81
     },
     "GOLD_USD": {
-      "price": 3783.3,
-      "change_pct": 2.32
+      "price": 3798.9,
+      "change_pct": 0.18
     },
     "BRENT": {
-      "price": 91.63,
-      "change_pct": 2.55
+      "price": 91.98,
+      "change_pct": -1.14
     },
     "USDINR": {
-      "price": 92.98,
-      "change_pct": 0.11
+      "price": 92.71,
+      "change_pct": -0.27
     }
   },
   "global_scroll": [
     {
-      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
       "impact": "Neutral"
     },
     {
-      "headline": "Fed, ECB and BOJ interest-rate decisions, Coinbase earnings: Crypto Week Ahead",
-      "impact": "Neutral"
-    },
-    {
-      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
+      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
       "impact": "Neutral"
     }
   ],
