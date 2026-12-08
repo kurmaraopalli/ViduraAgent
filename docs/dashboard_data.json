@@ -1,39 +1,43 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25921.2,
-      "change_pct": 0.87
+      "price": 25935.35,
+      "change_pct": 0.35
     },
     "SENSEX": {
-      "price": 84478.13,
-      "change_pct": 0.81
+      "price": 84539.02,
+      "change_pct": 0.4
     },
     "GOLD_USD": {
-      "price": 3798.9,
-      "change_pct": 0.18
+      "price": 3788.7,
+      "change_pct": -0.29
     },
     "BRENT": {
-      "price": 91.98,
-      "change_pct": -1.14
+      "price": 90.83,
+      "change_pct": 1.4
     },
     "USDINR": {
-      "price": 92.71,
-      "change_pct": -0.27
+      "price": 92.53,
+      "change_pct": -0.2
     }
   },
   "global_scroll": [
     {
-      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
+      "headline": "November CPI Preview: Inflation Temporarily Cooling, Pressures Remain High",
       "impact": "Neutral"
     },
     {
-      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
+      "headline": "Inflation remained elevated in October, CPI report shows, upping odds of Fed interest rate hike",
       "impact": "Neutral"
+    },
+    {
+      "headline": "Consumer inflation rises faster than expected in October, CPI report shows",
+      "impact": "Positive"
     }
   ],
   "daily_pulse": {
