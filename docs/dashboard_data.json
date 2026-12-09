@@ -1,43 +1,43 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25935.35,
-      "change_pct": 0.35
+      "price": 25963.35,
+      "change_pct": 0.12
     },
     "SENSEX": {
-      "price": 84539.02,
-      "change_pct": 0.4
+      "price": 84492.79,
+      "change_pct": -0.05
     },
     "GOLD_USD": {
-      "price": 3788.7,
-      "change_pct": -0.29
+      "price": 3816.7,
+      "change_pct": 0.28
     },
     "BRENT": {
-      "price": 90.83,
-      "change_pct": 1.4
+      "price": 88.89,
+      "change_pct": 0.27
     },
     "USDINR": {
-      "price": 92.53,
-      "change_pct": -0.2
+      "price": 92.43,
+      "change_pct": -0.1
     }
   },
   "global_scroll": [
     {
-      "headline": "November CPI Preview: Inflation Temporarily Cooling, Pressures Remain High",
+      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
       "impact": "Neutral"
     },
     {
-      "headline": "Inflation remained elevated in October, CPI report shows, upping odds of Fed interest rate hike",
+      "headline": "Fed, ECB and BOJ interest-rate decisions, Coinbase earnings: Crypto Week Ahead",
       "impact": "Neutral"
     },
     {
-      "headline": "Consumer inflation rises faster than expected in October, CPI report shows",
-      "impact": "Positive"
+      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
+      "impact": "Neutral"
     }
   ],
   "daily_pulse": {
