@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25963.35,
-      "change_pct": 0.12
+      "price": 25719.45,
+      "change_pct": -0.74
     },
     "SENSEX": {
-      "price": 84492.79,
-      "change_pct": -0.05
+      "price": 83968.29,
+      "change_pct": -0.62
     },
     "GOLD_USD": {
-      "price": 3816.7,
-      "change_pct": 0.28
+      "price": 3760.3,
+      "change_pct": -1.53
     },
     "BRENT": {
-      "price": 88.89,
-      "change_pct": 0.27
+      "price": 89.78,
+      "change_pct": 2.06
     },
     "USDINR": {
-      "price": 92.43,
-      "change_pct": -0.1
+      "price": 92.66,
+      "change_pct": 0.25
     }
   },
   "global_scroll": [
