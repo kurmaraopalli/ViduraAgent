@@ -10,33 +10,33 @@
       "change_pct": 0.78
     },
     "SENSEX": {
-      "price": 84623.56,
-      "change_pct": 0.78
+      "price": 84605.19,
+      "change_pct": 0.76
     },
     "GOLD_USD": {
-      "price": 3744.4,
-      "change_pct": 1.96
+      "price": 3743.7,
+      "change_pct": 1.94
     },
     "BRENT": {
-      "price": 83.35,
-      "change_pct": -5.34
+      "price": 84.77,
+      "change_pct": -3.73
     },
     "USDINR": {
-      "price": 92.32,
-      "change_pct": -0.36
+      "price": 92.42,
+      "change_pct": -0.26
     }
   },
   "global_scroll": [
     {
-      "headline": "Consumer Price Index: Inflation At 3.7% In November",
+      "headline": "Semiconductor Supply Chain Market to Grow from USD 479.58 Billion in 2025 to USD 728.54 Billion by 2035, at a CAGR of 4.27% - SNS Insider",
       "impact": "Neutral"
     },
     {
-      "headline": "Inflation Eases Slightly",
+      "headline": "A seismic shift in the supply chain",
       "impact": "Neutral"
     },
     {
-      "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "headline": "Are Semiconductor Restrictions on China Really Bad News for Japanese Companies? — The MATCH Act and the Restructuring of the Semiconductor Supply Chain in the AI Era —",
       "impact": "Neutral"
     }
   ],
