@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
@@ -18,8 +18,8 @@
       "change_pct": 1.94
     },
     "BRENT": {
-      "price": 84.77,
-      "change_pct": -3.73
+      "price": 83.04,
+      "change_pct": -5.69
     },
     "USDINR": {
       "price": 92.42,
@@ -28,15 +28,11 @@
   },
   "global_scroll": [
     {
-      "headline": "Semiconductor Supply Chain Market to Grow from USD 479.58 Billion in 2025 to USD 728.54 Billion by 2035, at a CAGR of 4.27% - SNS Insider",
+      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
       "impact": "Neutral"
     },
     {
-      "headline": "A seismic shift in the supply chain",
-      "impact": "Neutral"
-    },
-    {
-      "headline": "Are Semiconductor Restrictions on China Really Bad News for Japanese Companies? — The MATCH Act and the Restructuring of the Semiconductor Supply Chain in the AI Era —",
+      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
       "impact": "Neutral"
     }
   ],
