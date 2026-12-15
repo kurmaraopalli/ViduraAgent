@@ -1,43 +1,43 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25931.5,
-      "change_pct": -0.04
+      "price": 25900.6,
+      "change_pct": 0.06
     },
     "SENSEX": {
-      "price": 84350.42,
-      "change_pct": -0.32
+      "price": 84489.31,
+      "change_pct": 0.16
     },
     "GOLD_USD": {
-      "price": 3686.6,
-      "change_pct": -0.94
+      "price": 3726.6,
+      "change_pct": 0.05
     },
     "BRENT": {
-      "price": 85.28,
-      "change_pct": 1.57
+      "price": 81.84,
+      "change_pct": -3.66
     },
     "USDINR": {
-      "price": 92.15,
-      "change_pct": -0.18
+      "price": 91.98,
+      "change_pct": -0.21
     }
   },
   "global_scroll": [
     {
-      "headline": "Fed raises interest rates by a quarter point to cool inflation",
+      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
       "impact": "Neutral"
     },
     {
-      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "headline": "Inflation Eases Slightly",
       "impact": "Neutral"
     },
     {
-      "headline": "Fed, ECB and BOJ interest-rate decisions, Coinbase earnings: Crypto Week Ahead",
-      "impact": "Neutral"
+      "headline": "Consumer inflation rises faster than expected in October, CPI report shows",
+      "impact": "Positive"
     }
   ],
   "daily_pulse": {
