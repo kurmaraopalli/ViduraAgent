@@ -1,42 +1,42 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25666.7,
-      "change_pct": -1.05
+      "price": 25640.8,
+      "change_pct": -0.04
     },
     "SENSEX": {
-      "price": 83528.36,
-      "change_pct": -1.14
+      "price": 83484.61,
+      "change_pct": -0.05
     },
     "GOLD_USD": {
-      "price": 3660.8,
-      "change_pct": -1.3
+      "price": 3692.8,
+      "change_pct": -0.07
     },
     "BRENT": {
-      "price": 83.98,
-      "change_pct": 1.93
+      "price": 86.04,
+      "change_pct": -0.42
     },
     "USDINR": {
-      "price": 92.08,
-      "change_pct": 0.11
+      "price": 92.22,
+      "change_pct": 0.15
     }
   },
   "global_scroll": [
     {
-      "headline": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
-      "impact": "Negative"
-    },
-    {
-      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
       "impact": "Neutral"
     },
     {
-      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
+      "headline": "Inflation Eases Slightly",
+      "impact": "Neutral"
+    },
+    {
+      "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
       "impact": "Neutral"
     }
   ],
