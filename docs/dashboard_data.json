@@ -1,43 +1,43 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25640.8,
-      "change_pct": -0.04
+      "price": 25763.6,
+      "change_pct": 0.39
     },
     "SENSEX": {
-      "price": 83484.61,
-      "change_pct": -0.05
+      "price": 83787.47,
+      "change_pct": 0.31
     },
     "GOLD_USD": {
-      "price": 3692.8,
+      "price": 3689.3,
       "change_pct": -0.07
     },
     "BRENT": {
-      "price": 86.04,
-      "change_pct": -0.42
+      "price": 86.97,
+      "change_pct": -0.62
     },
     "USDINR": {
-      "price": 92.22,
-      "change_pct": 0.15
+      "price": 92.46,
+      "change_pct": 0.19
     }
   },
   "global_scroll": [
     {
-      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
+      "headline": "Fed raises interest rates by a quarter point to cool inflation",
       "impact": "Neutral"
     },
     {
-      "headline": "Inflation Eases Slightly",
+      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
       "impact": "Neutral"
     },
     {
-      "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "impact": "Neutral"
+      "headline": "Dollar dips and euro rises after Fed, ECB rate decisions; pound extends gains",
+      "impact": "Positive"
     }
   ],
   "daily_pulse": {
