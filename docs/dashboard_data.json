@@ -1,43 +1,39 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25763.6,
-      "change_pct": 0.39
+      "price": 25728.55,
+      "change_pct": 0.26
     },
     "SENSEX": {
-      "price": 83787.47,
-      "change_pct": 0.31
+      "price": 83654.4,
+      "change_pct": 0.15
     },
     "GOLD_USD": {
-      "price": 3689.3,
-      "change_pct": -0.07
+      "price": 3677.9,
+      "change_pct": -0.35
     },
     "BRENT": {
-      "price": 86.97,
-      "change_pct": -0.62
+      "price": 90.02,
+      "change_pct": 2.94
     },
     "USDINR": {
-      "price": 92.46,
-      "change_pct": 0.19
+      "price": 92.31,
+      "change_pct": 0.03
     }
   },
   "global_scroll": [
     {
-      "headline": "Fed raises interest rates by a quarter point to cool inflation",
+      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
       "impact": "Neutral"
     },
     {
-      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
       "impact": "Neutral"
-    },
-    {
-      "headline": "Dollar dips and euro rises after Fed, ECB rate decisions; pound extends gains",
-      "impact": "Positive"
     }
   ],
   "daily_pulse": {
@@ -68,9 +64,13 @@
       },
       "ai": {
         "opportunities": [
-          "AI adoption is gradually moving from pilots toward broader enterprise deployment."
+          "India Emerges As Silicon Valley's New Tech Powerhouse, AI & Chip Investments Reshape Global Manufacturing",
+          "Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure",
+          "India's AI Buildout: Achievements, Constraints, And The Question Of Measurement - OpEd"
         ],
-        "risks": []
+        "risks": [
+          "Artificial Intelligence as a Service (AIaaS) Market Forecast to Grow from $19.93 Billion (2025) to $102.69 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, Oracle & 17 ..."
+        ]
       }
     },
     "ten_year": {
