@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
@@ -18,8 +18,8 @@
       "change_pct": -0.35
     },
     "BRENT": {
-      "price": 90.02,
-      "change_pct": 2.94
+      "price": 87.8,
+      "change_pct": 0.4
     },
     "USDINR": {
       "price": 92.31,
@@ -28,11 +28,15 @@
   },
   "global_scroll": [
     {
-      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
+      "headline": "Fed raises interest rates by a quarter point to cool inflation",
       "impact": "Neutral"
     },
     {
-      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
+      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "impact": "Neutral"
+    },
+    {
+      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
       "impact": "Neutral"
     }
   ],
@@ -64,13 +68,9 @@
       },
       "ai": {
         "opportunities": [
-          "India Emerges As Silicon Valley's New Tech Powerhouse, AI & Chip Investments Reshape Global Manufacturing",
-          "Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure",
-          "India's AI Buildout: Achievements, Constraints, And The Question Of Measurement - OpEd"
+          "AI adoption is gradually moving from pilots toward broader enterprise deployment."
         ],
-        "risks": [
-          "Artificial Intelligence as a Service (AIaaS) Market Forecast to Grow from $19.93 Billion (2025) to $102.69 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, Oracle & 17 ..."
-        ]
+        "risks": []
       }
     },
     "ten_year": {
