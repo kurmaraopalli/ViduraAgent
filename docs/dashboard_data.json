@@ -1,42 +1,42 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25728.55,
-      "change_pct": 0.26
+      "price": 25551.4,
+      "change_pct": -1.0
     },
     "SENSEX": {
-      "price": 83654.4,
-      "change_pct": 0.15
+      "price": 83165.66,
+      "change_pct": -0.89
     },
     "GOLD_USD": {
-      "price": 3677.9,
-      "change_pct": -0.35
+      "price": 3663.7,
+      "change_pct": -0.58
     },
     "BRENT": {
-      "price": 87.8,
-      "change_pct": 0.4
+      "price": 87.31,
+      "change_pct": -1.23
     },
     "USDINR": {
-      "price": 92.31,
-      "change_pct": 0.03
+      "price": 92.39,
+      "change_pct": 0.1
     }
   },
   "global_scroll": [
     {
-      "headline": "Fed raises interest rates by a quarter point to cool inflation",
+      "headline": "Semiconductor Supply Chain Market to Grow from USD 479.58 Billion in 2025 to USD 728.54 Billion by 2035, at a CAGR of 4.27% - SNS Insider",
       "impact": "Neutral"
     },
     {
-      "headline": "US Fed holds rates: Will RBI get room to rethink policy",
+      "headline": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
       "impact": "Neutral"
     },
     {
-      "headline": "Week Ahead for FX, Bonds: Decisions From Fed, Other Central Banks in Focus",
+      "headline": "Tesla's Semiconductor Ambitions Could Undermine Samsung's $16.5 Billion Chip Deal",
       "impact": "Neutral"
     }
   ],
