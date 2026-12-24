@@ -1,38 +1,42 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25512.7,
-      "change_pct": 0.26
+      "price": 25286.3,
+      "change_pct": -0.68
     },
     "SENSEX": {
-      "price": 82846.74,
-      "change_pct": 0.11
+      "price": 82261.63,
+      "change_pct": -0.67
     },
     "GOLD_USD": {
-      "price": 3621.5,
-      "change_pct": 0.66
+      "price": 3672.3,
+      "change_pct": 2.07
     },
     "BRENT": {
-      "price": 89.39,
-      "change_pct": -1.4
+      "price": 88.07,
+      "change_pct": -2.86
     },
     "USDINR": {
-      "price": 92.84,
-      "change_pct": 0.06
+      "price": 92.94,
+      "change_pct": 0.11
     }
   },
   "global_scroll": [
     {
-      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
+      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
       "impact": "Neutral"
     },
     {
-      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
+      "headline": "The US ended 2025 with steady but elevated inflation in December",
+      "impact": "Neutral"
+    },
+    {
+      "headline": "Here's the inflation breakdown for October 2026 — in one chart",
       "impact": "Neutral"
     }
   ],
