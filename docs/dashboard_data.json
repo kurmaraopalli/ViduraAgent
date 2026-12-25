@@ -1,42 +1,42 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25286.3,
-      "change_pct": -0.68
+      "price": 25280.4,
+      "change_pct": -0.71
     },
     "SENSEX": {
-      "price": 82261.63,
-      "change_pct": -0.67
+      "price": 82179.2,
+      "change_pct": -0.77
     },
     "GOLD_USD": {
-      "price": 3672.3,
-      "change_pct": 2.07
+      "price": 3646.7,
+      "change_pct": -0.3
     },
     "BRENT": {
-      "price": 88.07,
-      "change_pct": -2.86
+      "price": 90.8,
+      "change_pct": 3.43
     },
     "USDINR": {
-      "price": 92.94,
+      "price": 92.93,
       "change_pct": 0.11
     }
   },
   "global_scroll": [
     {
-      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
+      "headline": "Fed raises interest rates by a quarter point to cool inflation",
       "impact": "Neutral"
     },
     {
-      "headline": "The US ended 2025 with steady but elevated inflation in December",
+      "headline": "Europe's major central banks poised to follow the Fed with year-end rate hikes",
       "impact": "Neutral"
     },
     {
-      "headline": "Here's the inflation breakdown for October 2026 — in one chart",
+      "headline": "What to Expect from the Fed's Decision on Interest Rates Today",
       "impact": "Neutral"
     }
   ],
