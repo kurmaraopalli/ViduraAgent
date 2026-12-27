@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
@@ -14,12 +14,12 @@
       "change_pct": -0.77
     },
     "GOLD_USD": {
-      "price": 3646.7,
-      "change_pct": -0.3
+      "price": 3651.5,
+      "change_pct": -0.16
     },
     "BRENT": {
-      "price": 90.8,
-      "change_pct": 3.43
+      "price": 87.94,
+      "change_pct": 0.17
     },
     "USDINR": {
       "price": 92.93,
@@ -28,15 +28,11 @@
   },
   "global_scroll": [
     {
-      "headline": "Semiconductor Supply Chain Market to Grow from USD 479.58 Billion in 2025 to USD 728.54 Billion by 2035, at a CAGR of 4.27% - SNS Insider",
+      "headline": "Live market and news feeds are being refreshed; fallback content is active.",
       "impact": "Neutral"
     },
     {
-      "headline": "Glass Substrate Market to Reach US$10.85 Billion by 2034 at 4.26% CAGR, Driven by Semiconductor Innovation and Advanced Optical Applications",
-      "impact": "Neutral"
-    },
-    {
-      "headline": "Introducing CCHP: Actively Managed Exposure To China's Semiconductor Supply Chain",
+      "headline": "ViduraAgent will populate richer signals once live feeds respond normally.",
       "impact": "Neutral"
     }
   ],
