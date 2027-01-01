@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25241.6,
-      "change_pct": 0.37
+      "price": 25292.8,
+      "change_pct": 0.13
     },
     "SENSEX": {
-      "price": 81935.65,
-      "change_pct": 0.36
+      "price": 82249.19,
+      "change_pct": 0.16
     },
     "GOLD_USD": {
       "price": null,
@@ -22,21 +22,21 @@
       "change_pct": null
     },
     "USDINR": {
-      "price": 93.5,
-      "change_pct": -0.19
+      "price": 93.56,
+      "change_pct": -0.02
     }
   },
   "global_scroll": [
     {
-      "headline": "Fed raises interest rates by a quarter point to cool inflation",
+      "headline": "Here's the inflation breakdown for October 2026 — in one chart",
       "impact": "Neutral"
     },
     {
-      "headline": "US Fed pauses rates, but RBI may hike twice more by February 2027 - here's why",
+      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
       "impact": "Neutral"
     },
     {
-      "headline": "RBI MPC interest rate decision in focus: Can a 25 bps hike trigger a market sell-off?",
+      "headline": "What Millions of Data Points Reveal About US Inflation",
       "impact": "Neutral"
     }
   ],
