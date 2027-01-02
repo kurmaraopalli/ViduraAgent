@@ -1,17 +1,17 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "publisher": {
     "name": "Kurma Rao Palli",
     "profile_url": "https://kurmaraopalli.github.io/About-Me/"
   },
   "market_snapshot": {
     "NIFTY50": {
-      "price": 25292.8,
-      "change_pct": 0.13
+      "price": 25275.5,
+      "change_pct": 0.07
     },
     "SENSEX": {
-      "price": 82249.19,
-      "change_pct": 0.16
+      "price": 82154.55,
+      "change_pct": 0.05
     },
     "GOLD_USD": {
       "price": null,
@@ -22,8 +22,8 @@
       "change_pct": null
     },
     "USDINR": {
-      "price": 93.56,
-      "change_pct": -0.02
+      "price": 93.55,
+      "change_pct": -0.03
     }
   },
   "global_scroll": [
@@ -36,7 +36,7 @@
       "impact": "Neutral"
     },
     {
-      "headline": "What Millions of Data Points Reveal About US Inflation",
+      "headline": "Inflation Eases Slightly",
       "impact": "Neutral"
     }
   ],
